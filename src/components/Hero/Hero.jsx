@@ -23,8 +23,8 @@ function Hero() {
             <a href="#projects" className="button button-primary">
               Explore Work <ArrowRight size={16} />
             </a>
-            <a href="#contact" className="button button-secondary">
-              View Resume <Download size={16} />
+            <a href="/resume.pdf" download="Aravindth_Resume.pdf" className="button button-secondary">
+              Download Resume <Download size={16} />
             </a>
           </div>
         </div>

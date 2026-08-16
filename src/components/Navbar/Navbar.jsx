@@ -16,7 +16,6 @@ function Navbar() {
             </a>
           ))}
         </nav>
-        <a href="#contact" className="button button-primary">Download Resume</a>
         <button className="button button-secondary" onClick={() => setMenuOpen((prev) => !prev)} style={{ padding: '0.5rem' }}>
           {menuOpen ? <X size={18} /> : <Menu size={18} />}
         </button>
